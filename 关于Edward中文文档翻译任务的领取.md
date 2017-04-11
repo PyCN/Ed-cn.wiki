@@ -1,5 +1,5 @@
 ## [Tutorials](http://edwardlib.org/tutorials/) 
-### [Bayesian linear regression](http://edwardlib.org/tutorials/supervised-regression)  认领人：
+### [Bayesian linear regression](http://edwardlib.org/tutorials/supervised-regression)  认领人：Lyoneidas
 ### [Linear mixed effects models](http://edwardlib.org/tutorials/linear-mixed-effects-models)  认领人：excitedFrog
 ### [Gaussian process classification](http://edwardlib.org/tutorials/supervised-classification)  认领人：peterjaq
 ### [Mixture models](http://edwardlib.org/tutorials/unsupervised)  认领人：
