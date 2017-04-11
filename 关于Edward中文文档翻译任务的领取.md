@@ -1,0 +1,12 @@
+## [Tutorials](http://edwardlib.org/tutorials/)  认领人：
+### [Bayesian linear regression](http://edwardlib.org/tutorials/supervised-regression)  认领人：
+### [Linear mixed effects models](http://edwardlib.org/tutorials/linear-mixed-effects-models)  认领人：
+### [Gaussian process classification](http://edwardlib.org/tutorials/supervised-classification)  认领人：
+### [Mixture models](http://edwardlib.org/tutorials/unsupervised)  认领人：
+### [Latent space models](http://edwardlib.org/tutorials/latent-space-models)  认领人：
+### [Mixture density networks](http://edwardlib.org/tutorials/mixture-density-network)  认领人：
+### [Generative adversarial networks](http://edwardlib.org/tutorials/gan)  认领人：
+### [Probabilistic decoder](http://edwardlib.org/tutorials/decoder)  认领人：
+### [Inference networks](edwardlib.org/tutorials/inference-networks)  认领人：
+### [Bayesian neural network](http://edwardlib.org/tutorials/bayesian-neural-network)  认领人：
+### [Probabilistic PCA](http://edwardlib.org/tutorials/probabilistic-pca)  认领人：
