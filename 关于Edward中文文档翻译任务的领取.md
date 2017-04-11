@@ -2,7 +2,7 @@
 ### [Bayesian linear regression](http://edwardlib.org/tutorials/supervised-regression)  认领人：Lyoneidas
 ### [Linear mixed effects models](http://edwardlib.org/tutorials/linear-mixed-effects-models)  认领人：excitedFrog
 ### [Gaussian process classification](http://edwardlib.org/tutorials/supervised-classification)  认领人：peterjaq
-### [Mixture models](http://edwardlib.org/tutorials/unsupervised)  认领人：
+### [Mixture models](http://edwardlib.org/tutorials/unsupervised)  认领人：llcc402
 ### [Latent space models](http://edwardlib.org/tutorials/latent-space-models)  认领人：
 ### [Mixture density networks](http://edwardlib.org/tutorials/mixture-density-network)  认领人：
 ### [Generative adversarial networks](http://edwardlib.org/tutorials/gan)  认领人：
