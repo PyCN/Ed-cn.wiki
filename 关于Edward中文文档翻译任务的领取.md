@@ -1,4 +1,4 @@
-## [Tutorials](http://edwardlib.org/tutorials/)  认领人：
+## [Tutorials](http://edwardlib.org/tutorials/) 
 ### [Bayesian linear regression](http://edwardlib.org/tutorials/supervised-regression)  认领人：
 ### [Linear mixed effects models](http://edwardlib.org/tutorials/linear-mixed-effects-models)  认领人：
 ### [Gaussian process classification](http://edwardlib.org/tutorials/supervised-classification)  认领人：
