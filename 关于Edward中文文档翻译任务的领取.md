@@ -5,7 +5,7 @@
 ### [Mixture models](http://edwardlib.org/tutorials/unsupervised)  认领人：llcc402
 ### [Latent space models](http://edwardlib.org/tutorials/latent-space-models)  认领人：yunpengb
 ### [Mixture density networks](http://edwardlib.org/tutorials/mixture-density-network)  认领人：sxqs-yang
-### [Generative adversarial networks](http://edwardlib.org/tutorials/gan)  认领人：
+### [Generative adversarial networks](http://edwardlib.org/tutorials/gan)  认领人：lizekang
 ### [Probabilistic decoder](http://edwardlib.org/tutorials/decoder)  认领人：zihaohu
 ### [Inference networks](edwardlib.org/tutorials/inference-networks)  认领人：
 ### [Bayesian neural network](http://edwardlib.org/tutorials/bayesian-neural-network)  认领人：xinxiao
