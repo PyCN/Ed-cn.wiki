@@ -8,5 +8,5 @@
 ### [Generative adversarial networks](http://edwardlib.org/tutorials/gan)  认领人：
 ### [Probabilistic decoder](http://edwardlib.org/tutorials/decoder)  认领人：
 ### [Inference networks](edwardlib.org/tutorials/inference-networks)  认领人：
-### [Bayesian neural network](http://edwardlib.org/tutorials/bayesian-neural-network)  认领人：
+### [Bayesian neural network](http://edwardlib.org/tutorials/bayesian-neural-network)  认领人：xinxiao
 ### [Probabilistic PCA](http://edwardlib.org/tutorials/probabilistic-pca)  认领人：
