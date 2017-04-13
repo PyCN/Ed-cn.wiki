@@ -7,6 +7,6 @@
 ### [Mixture density networks](http://edwardlib.org/tutorials/mixture-density-network)  认领人：sxqs-yang
 ### [Generative adversarial networks](http://edwardlib.org/tutorials/gan)  认领人：lizekang
 ### [Probabilistic decoder](http://edwardlib.org/tutorials/decoder)  认领人：zihaohu
-### [Inference networks](edwardlib.org/tutorials/inference-networks)  认领人：
+### [Inference networks](http://edwardlib.org/tutorials/inference-networks)  认领人：ariwaranosai
 ### [Bayesian neural network](http://edwardlib.org/tutorials/bayesian-neural-network)  认领人：xinxiao
 ### [Probabilistic PCA](http://edwardlib.org/tutorials/probabilistic-pca)  认领人：认领人 xiaohuqian
